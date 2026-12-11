@@ -23,7 +23,7 @@ author_profile: true
   <article class="project-card">
     <p class="work-meta">Python · PettingZoo · PyTorch · MAPPO</p>
     <h3><a href="{{ '/portfolio/shadow-duo/' | relative_url }}">Shadow Duo — Cooperative Multi-agent RL</a></h3>
-    <p>Built a two-agent light-and-shadow platform game and parallel RL environment. The published best policies achieve 100/100 completion on the fixed L01 task and 20/20 completion on seeded L08 test maps, with checkpoints, logs, action replays, and videos available in the repository.</p>
+    <p>Built a two-agent light-and-shadow game and PettingZoo Parallel environment with 14 missions across 96-, 128-, and 192-dimensional observation suites. Published curriculum policies average 95% on D01-D08, 100% on D09-D11, and 84.33% on D12-D14; the newest suite adds finite light energy, true route branching, and witnessed procedural maps.</p>
     <p><a class="text-link" href="https://github.com/YWliu040120/RL_based_Shadow-Duo">View on GitHub</a></p>
   </article>
 </div>

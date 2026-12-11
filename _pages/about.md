@@ -60,7 +60,7 @@ redirect_from:
   <article class="project-card">
     <p class="work-meta">Multi-agent reinforcement learning</p>
     <h3><a href="{{ '/portfolio/shadow-duo/' | relative_url }}">Shadow Duo</a></h3>
-    <p>A cooperative light-and-shadow platformer and PettingZoo environment with MAPPO, behavior-cloning warm starts, curriculum learning, published checkpoints, and reproducible evaluation.</p>
+    <p>A cooperative PettingZoo platformer spanning 14 missions, from dynamic bridges and moving platforms to energy management and procedural branches. Separate curriculum policies average 95% on D01-D08, 100% on D09-D11, and 84.33% on D12-D14.</p>
   </article>
   <article class="project-card">
     <p class="work-meta">Deep Space Exploration Laboratory</p>
